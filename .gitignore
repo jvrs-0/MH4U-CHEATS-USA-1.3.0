@@ -1,0 +1,15 @@
+# Never commit game files, saves or keys
+*.3ds
+*.cia
+*.cci
+*.cxi
+*.app
+*.sav
+*.bak
+*.zip
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
