@@ -66,7 +66,7 @@ version only.
   out by reading the port's source from its GitHub repository (`gather.cpp`, `hooks.cpp`, `weapon_tree.cpp`,
   `hunt_aids.cpp`) to find the game's memory layout and addresses, then written out as Gateway codes. The research is
   theirs; this repository only packages it in the cheat format.
-- Collected and adapted by [@your-github-username](https://github.com/your-github-username).
+- Collected and adapted by [@jvrs-0](https://github.com/jvrs-0)
 
 If you wrote a code used here and want it credited differently, or removed, please open an issue.
 
