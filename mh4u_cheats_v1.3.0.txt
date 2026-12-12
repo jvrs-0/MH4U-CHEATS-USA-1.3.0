@@ -1,5 +1,25 @@
-[Monster HP 1 (sekali pukul mati)]
-*Semua monster di quest HP-nya jadi 1: sekali pukul langsung mati, quest clear seperti biasa. Hanya MH4U USA 1.3.0. Pakai solo saja.
+# MH4U cheats, USA 1.3.0 (Title ID 0004000000126300), Azahar/Citra (Gateway) format.
+# All cheats start OFF: turn them on one at a time in Mods & Cheats > Cheats.
+# For USA 1.3.0 only, best used in solo quests. Back up your save before trying.
+# Credits: FORT42 (HP/stamina codes, v1.1), the 4u-native port developer (addresses documented in its source), tester: jvrs.
+# Contents (13 cheats):
+#   1. Monster HP 1 (one-hit kill)
+#   2. Monster HP 0 (experimental)
+#   3. Infinite Health
+#   4. Infinite Stamina
+#   5. Instant quest complete (press SELECT+R)
+#   6. Instant quest complete (hold L + D-pad Down) (experimental)
+#   7. No 20-second wait after quest ends (experimental)
+#   8. Unlimited gathering (herb/mining/bug/bone spots)
+#   9. Unlimited carving (monster carcasses)
+#  10. Item pouch never runs out (x99)
+#  11. Quest rewards become x99
+#  12. Full purple sharpness on all weapons (experimental)
+#  13. Monsters always painted on the map
+# Note: cheats labeled (experimental) have not been tested in the game. Do not enable Monster HP 1 and Monster HP 0 together.
+
+[Monster HP 1 (one-hit kill)]
+*Sets the HP of every monster in the quest to 1: one hit kills, and the quest clears as usual. MH4U USA 1.3.0 only. Use solo only.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -352,10 +372,9 @@ B0000E28 00000000
 300003E8 7FFFFFFF
 000003E8 00000001
 D2000000 00000000
-
-[Monster HP 0 (eksperimental)]
-*Coba versi ini kalau mau monster mati tanpa dipukul. Belum dites: kalau game nge-bug, matikan dan pakai versi HP 1. Backup save dulu.
-*Hasil tes: tidak langsung menyelesaikan quest delivery (Paw Pass); belum dites di quest hunt.
+[Monster HP 0 (experimental)]
+*Try this version if you want monsters to die without being hit. Untested: if the game glitches, turn it off and use the HP 1 version. Back up your save first.
+*Test result: does not instantly complete delivery quests (Paw Pass); not yet tested on hunt quests.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -710,9 +729,9 @@ B0000E28 00000000
 D2000000 00000000
 
 [Infinite Health]
-*Dari kode FORT42 (v1.1). Hanya menulis kalau nilai HP di memori masuk akal (1-150); kalau alamatnya salah, tidak terjadi apa-apa.
-*Hanya MH4U USA 1.3.0, solo. Backup save dulu.
-*Dites di game: bar HP dan stamina ikut memanjang saat aktif.
+*From FORT42's code (v1.1). Only writes when the HP value in memory is plausible (1-150); if the address is wrong, nothing happens.
+*MH4U USA 1.3.0 only, solo. Back up your save first.
+*Tested in game: the HP and stamina bars extend while it is active.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -731,9 +750,9 @@ B0000A98 00000000
 D2000000 00000000
 
 [Infinite Stamina]
-*Dari kode FORT42 (v1.1). Hanya menulis kalau nilai HP di memori masuk akal (1-150); kalau alamatnya salah, tidak terjadi apa-apa.
-*Hanya MH4U USA 1.3.0, solo. Backup save dulu.
-*Dites di game: stamina tidak berkurang, bar-nya ikut memanjang.
+*From FORT42's code (v1.1). Only writes when the HP value in memory is plausible (1-150); if the address is wrong, nothing happens.
+*MH4U USA 1.3.0 only, solo. Back up your save first.
+*Tested in game: stamina does not drain and the bar extends.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -751,10 +770,10 @@ B0000A98 00000000
 00001190 44610000
 D2000000 00000000
 
-[Quest complete instan (tekan SELECT+R)]
-*Saat quest berjalan, tekan SELECT+R: status quest (holder +0xad24) diset 3 = complete, lalu hitung mundur kembali ke desa.
-*Hadiah bisa kosong/kurang kalau target belum diburu. Kalau nge-hang, matikan dan pakai Monster HP 1. Backup save dulu.
-*Dites di game: hadiah keluar normal. Di gamepad ada jeda singkat (port menahan SELECT ~60 ms); pakai versi L + D-pad Bawah.
+[Instant quest complete (press SELECT+R)]
+*While a quest is running, press SELECT+R: the quest state (holder +0xad24) is set to 3 = complete, then the countdown back to the village starts.
+*Rewards may be empty or reduced if the target has not been hunted. If it hangs, turn it off and use Monster HP 1. Back up your save first.
+*Tested in game: rewards come out normally. On a gamepad there is a short delay (the port holds SELECT for ~60 ms); use the L + D-pad Down version.
 DD000000 00000104
 D3000000 00000000
 B0FB6B7C 00000000
@@ -765,10 +784,9 @@ B0FBEFFC 00000000
 7000AD24 FF000003
 2000AD24 00000003
 D2000000 00000000
-
-[Quest complete instan (tahan L + D-pad Bawah) (eksperimental)]
-*Versi untuk gamepad: tahan L dan D-pad Bawah bersamaan saat quest berjalan. Tidak memakai SELECT, jadi tanpa jeda.
-*Sama seperti versi SELECT+R: status quest diset 3 = complete. Backup save dulu.
+[Instant quest complete (hold L + D-pad Down) (experimental)]
+*Gamepad version: hold L and D-pad Down together while a quest is running. Does not use SELECT, so there is no delay.
+*Same as the SELECT+R version: the quest state is set to 3 = complete. Back up your save first.
 DD000000 00000280
 D3000000 00000000
 B0FB6B7C 00000000
@@ -780,9 +798,9 @@ B0FBEFFC 00000000
 2000AD24 00000003
 D2000000 00000000
 
-[Tanpa tunggu 20 detik setelah quest selesai (eksperimental)]
-*Waktu tunggu sebelum kembali ke desa jadi ~1 detik (holder +0xad60). Jangan dipakai kalau masih mau carve.
-*Sumber: hooks.cpp (QuestPlaying/UpdateSkip). Belum dites.
+[No 20-second wait after quest ends (experimental)]
+*Cuts the wait before returning to the village to ~1 second (holder +0xad60). Do not use it if you still want to carve.
+*Source: hooks.cpp (QuestPlaying/UpdateSkip). Untested.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -793,9 +811,9 @@ B0FBEFFC 00000000
 0000AD60 0000003C
 D2000000 00000000
 
-[Gathering tak terbatas (titik herba/tambang/serangga/tulang)]
-*Titik gather tidak pernah habis: sisa gather dijadikan 0xFFFF (endless, sama seperti titik di camp).
-*Sumber: gather.cpp (cPop +0x2e kind, +0x30 sisa gather). Hanya MH4U USA 1.3.0.
+[Unlimited gathering (herb/mining/bug/bone spots)]
+*Gathering spots never run out: the remaining gathers are set to 0xFFFF (endless, same as the spots at camp).
+*Source: gather.cpp (cPop +0x2e kind, +0x30 gathers left). MH4U USA 1.3.0 only.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -1444,9 +1462,9 @@ D0000000 00000000
 D0000000 00000000
 D2000000 00000000
 
-[Carve tak terbatas (bangkai monster)]
-*Titik carve bangkai/ekor tidak pernah habis, carve sepuasnya sampai bangkainya hilang.
-*Sumber: gather.cpp (cPop kind 3 = carve). Pakai solo.
+[Unlimited carving (monster carcasses)]
+*Carcass/tail carve spots never run out: carve as much as you like until the carcass disappears.
+*Source: gather.cpp (cPop kind 3 = carve). Use solo only.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -2095,10 +2113,10 @@ D0000000 00000000
 D0000000 00000000
 D2000000 00000000
 
-[Item pouch tidak habis (x99)]
-*Semua item di pouch yang jumlahnya >0 ditahan di 99 selama quest. Slot kosong tidak disentuh.
-*Ganti 00000063 jadi nilai lain (mis. 0000000A = 10) kalau mau lebih wajar.
-*Jumlah ini ikut tersimpan setelah quest. Sumber: gather.cpp (hunter +0xe30 state, +0x236 pouch). Solo (P1).
+[Item pouch never runs out (x99)]
+*Every item in the pouch with a quantity above 0 is held at 99 during the quest. Empty slots are not touched.
+*Change 00000063 to another value (e.g. 0000000A = 10) if you want something more reasonable.
+*The amount is kept after the quest. Source: gather.cpp (hunter +0xe30 state, +0x236 pouch). Solo (P1).
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100
@@ -2232,9 +2250,9 @@ A00002D4 00000000
 D0000000 00000000
 D2000000 00000000
 
-[Hadiah quest jadi x99]
-*Di layar hadiah, setiap item hadiah (daftar utama dan kedua) jumlahnya jadi 99.
-*Kalau item box penuh, sisanya tetap di daftar. Sumber: hooks.cpp (rewards screen +0x4a / +0x10a).
+[Quest rewards become x99]
+*On the rewards screen, every reward item (main and sub lists) is set to a quantity of 99.
+*If the item box is full, the rest stays in the list. Source: hooks.cpp (rewards screen +0x4a / +0x10a).
 D3000000 00000000
 60EF32B4 00000000
 B0EF32B4 00000000
@@ -2530,10 +2548,10 @@ A00001C8 00000000
 D0000000 00000000
 D2000000 00000000
 
-[Sharpness ungu penuh semua senjata (eksperimental)]
-*Mengubah tabel sharpness game: semua warna jadi ungu sepanjang batas senjata itu.
-*Aktifkan di desa, lalu ganti/pakai ulang senjata dan masuk quest. Matikan + restart game untuk kembali normal.
-*Sumber: weapon_tree.cpp (0x00F581E4, 119 baris x 7 u16). Belum dites: backup save dulu.
+[Full purple sharpness on all weapons (experimental)]
+*Modifies the game's sharpness table: every color becomes purple for the whole length of that weapon's sharpness bar.
+*Enable it in the village, then re-equip/switch your weapon and enter a quest. Turn it off and restart the game to go back to normal.
+*Source: weapon_tree.cpp (0x00F581E4, 119 rows x 7 u16). Untested: back up your save first.
 D3000000 00000000
 00F581E4 00000000
 00F581E8 00000000
@@ -2954,9 +2972,9 @@ D3000000 00000000
 10F58864 000001C2
 D2000000 00000000
 
-[Monster selalu ter-paint di peta]
-*Semua monster tampil di peta sejak awal quest (timer paint +0x20c ditahan 7400, di atas batas Palico 7200).
-*Versi kode 3DS dari fitur monsters_on_map port (hunt_aids.cpp). Pakai solo.
+[Monsters always painted on the map]
+*All monsters show on the map from the start of the quest (paint timer +0x20c held at 7400, above the Palico limit of 7200).
+*3DS code version of the port's monsters_on_map feature (hunt_aids.cpp). Use solo only.
 D3000000 00000000
 B0FB6B7C 00000000
 9000002A 00FF0100

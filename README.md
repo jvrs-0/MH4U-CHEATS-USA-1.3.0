@@ -32,7 +32,7 @@ in the game. *experimental* = may misbehave. *untested* = not tried yet.
 | Full purple sharpness, all weapons | Changes the game's sharpness table so every colour becomes purple up to the weapon's limit. Enable it in the village, then re-equip and enter a quest. Turn it off and restart the game to go back to normal. | matches source, experimental, untested |
 | Monsters always on the map | Every monster shows on the map from the start of the quest. The port also has this built in (**Hunting aids**), so use one or the other. | |
 
-The notes inside each cheat in the file describe it in more detail (in Indonesian).
+The notes inside each cheat in the file describe it in more detail (in English).
 
 ## How these were made
 
@@ -66,7 +66,7 @@ version only.
   out by reading the port's source from its GitHub repository (`gather.cpp`, `hooks.cpp`, `weapon_tree.cpp`,
   `hunt_aids.cpp`) to find the game's memory layout and addresses, then written out as Gateway codes. The research is
   theirs; this repository only packages it in the cheat format.
-- Collected and adapted by [@jvrs-0](https://github.com/jvrs-0)
+- Collected and adapted by [@jvrs-0](https://github.com/jvrs-0).
 
 If you wrote a code used here and want it credited differently, or removed, please open an issue.
 

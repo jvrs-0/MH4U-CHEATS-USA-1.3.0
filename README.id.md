@@ -32,7 +32,7 @@ game. *eksperimental* = bisa bermasalah. *belum dites* = belum dicoba.
 | Sharpness ungu penuh semua senjata | Mengubah tabel sharpness game: semua warna jadi ungu sepanjang batas senjata. Aktifkan di desa, ganti/pakai ulang senjata, lalu masuk quest. Matikan dan restart game untuk kembali normal. | matches source, eksperimental, belum dites |
 | Monster selalu ter-paint di peta | Semua monster tampil di peta sejak awal quest. Port juga punya fitur ini bawaan (**Hunting aids**), jadi pakai salah satu saja. | |
 
-Catatan di dalam tiap cheat pada file menjelaskan detailnya.
+Catatan di dalam tiap cheat pada file menjelaskan detailnya (berbahasa Inggris).
 
 ## Cara cheat ini dibuat
 
@@ -65,7 +65,7 @@ Kalau cheat tidak berefek, pastikan game-mu **USA v1.3.0**: alamatnya hanya coco
   dengan membaca source port dari repo GitHub-nya (`gather.cpp`, `hooks.cpp`, `weapon_tree.cpp`, `hunt_aids.cpp`) untuk
   mencari tata letak memori dan alamat game, lalu ditulis sebagai kode Gateway. Risetnya milik mereka; repo ini hanya
   mengemasnya ke format cheat.
-- Dikumpulkan dan disesuaikan oleh [@jvrs-0](https://github.com/jvrs-0)
+- Dikumpulkan dan disesuaikan oleh [@jvrs-0](https://github.com/jvrs-0).
 
 Kalau kamu pembuat salah satu kode di sini dan ingin kreditnya diubah atau kodenya dihapus, buka issue.
 
